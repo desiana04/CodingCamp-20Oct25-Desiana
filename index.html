@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== FORM MASUKKAN NAMA ===== -->
+  <div class="welcome-overlay" id="welcomeOverlay">
+    <div class="welcome-box">
+      <h2>Masukkan Nama Anda</h2>
+      <input type="text" id="userNameInput" placeholder="Ketik nama kamu di sini" />
+      <button id="startBtn">Ok</button>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">MyWebsite</h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HOME SECTION ===== -->
+  <section id="home" class="welcome">
+    <h1 id="welcome-text">Hi, Welcome To Website</h1>
+    <p id="current-date"></p>
+  </section>
+
+  <!-- ===== HEADQUARTER ===== -->
+  <section class="headquarters">
+    <h2>Our Headquarter</h2>
+    <div class="cities">
+      <div class="city">Jakarta</div>
+      <div class="city">Bandung</div>
+      <div class="city">Surabaya</div>
+    </div>
+  </section>
+
+  <!-- ===== PROFILE SECTION ===== -->
+  <section id="profile" class="profile">
+    <div class="about">
+      <h2>Tentang Perusahaan</h2>
+      <p>
+        Kami adalah perusahaan teknologi yang berfokus pada solusi digital inovatif. 
+        Didirikan sejak 2020, kami telah membantu berbagai bisnis di Indonesia untuk 
+        berkembang melalui layanan pengembangan web, desain UI/UX, dan transformasi digital.
+      </p>
+    </div>
+
+    <div class="vision-mission">
+      <div class="vision">
+        <h3>Visi</h3>
+        <p>
+          Menjadi perusahaan digital terdepan di Asia Tenggara yang menghadirkan dampak positif bagi masyarakat melalui inovasi teknologi.
+        </p>
+      </div>
+      <div class="mission">
+        <h3>Misi</h3>
+        <ul>
+          <li>Meningkatkan kualitas layanan berbasis teknologi.</li>
+          <li>Mendukung transformasi digital bagi UMKM dan perusahaan besar.</li>
+          <li>Mengembangkan talenta muda di bidang teknologi informasi.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portfolio</h2>
+    <p>Contoh hasil proyek akan ditambahkan di sini.</p>
+  </section>
+
+  <!-- ===== MESSAGE US ===== -->
+  <section id="message" class="message-form">
+    <h2>Message Us</h2>
+    <div class="form-container">
+      <form id="contactForm">
+        <label>Nama:</label>
+        <input type="text" id="name" placeholder="Masukkan nama anda" required />
+
+        <label>Tanggal lahir:</label>
+        <input type="date" id="birthdate" required />
+
+        <label>Jenis Kelamin:</label>
+        <div class="gender">
+          <input type="radio" name="gender" value="Laki-laki" required /> Laki-laki
+          <input type="radio" name="gender" value="Perempuan" required /> Perempuan
+        </div>
+
+        <label>Pesan:</label>
+        <textarea id="messageInput" rows="4" required></textarea>
+
+        <button type="submit">Kirim</button>
+      </form>
+
+      <div id="result"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Created by Desiana © 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
